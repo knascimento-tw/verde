@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+background-color: rgb(128, 179, 161);
+display: flex;
+  justify-content: center;}
+ul li {
+  float: left;
+  border-right: 1px solid #bbbbbb;
+}
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px 10px 15px;
+  text-decoration: none;
+}
+ul li a:hover {
+  background-color: #2b3e2c;
+  font-size: 20px;
+}
+ul li:last-child {
+  border-right: none;
+}
+#banner img{ width: 100%;}
